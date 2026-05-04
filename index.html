@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Baking Altitude Calculator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Baking Altitude Calculator</h1>
+    <p>Enter your elevation to get recommended baking adjustments in grams and cups for cakes, cookies, and quick breads.</p>
+
+    <form id="altitude-form">
+      <label for="altitude">Altitude (feet)</label>
+      <input id="altitude" name="altitude" type="number" min="0" step="1" placeholder="e.g. 5000" required />
+
+      <label for="recipe-url">Recipe link (optional)</label>
+      <input id="recipe-url" name="recipe-url" type="url" placeholder="https://example.com/cake-recipe" />
+      <p class="hint">Add a recipe link to auto-detect cakes, cookies, or quick breads.</p>
+
+      <label for="recipe-type">Recipe type</label>
+      <select id="recipe-type" name="recipe-type">
+        <option value="cakes">Cakes</option>
+        <option value="cookies">Cookies</option>
+        <option value="quick-breads">Quick breads</option>
+      </select>
+
+      <button type="submit">Calculate Adjustments</button>
+    </form>
+
+    <section id="results" class="results hidden">
+      <h2>Adjustment recommendations</h2>
+      <div id="output"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
